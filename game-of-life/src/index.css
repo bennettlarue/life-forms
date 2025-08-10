@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  background-color: white;
+}
+canvas {
+  display: block; /* prevents scrollbar */
+  width: 15rem;
+  height: 15rem;
+  margin: auto;
+  border: 1px solid black;
+}
